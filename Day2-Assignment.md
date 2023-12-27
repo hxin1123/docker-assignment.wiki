@@ -41,12 +41,12 @@ echo "Hello, Docker Volumes!" > hello.txt
 ```ls```
 
 ## 4. Transferring Volume to a New Container
-* Remove the First Container:
-  * Exit the container's shell:
+Remove the First Container:
+* Exit the container's shell:
 ```
 exit
 ```
-  * Remove the container:
+* Remove the container:
 ```
 docker rm my_first_container
 ```
@@ -57,14 +57,14 @@ docker run -it --name my_second_container -v my_volume:/data alpine
 This starts another Alpine container (my_second_container) with the same volume attached.
 
 5. Verifying Data Persistence
-* In the New Container:
-  * Navigate to /data:
+In the New Container:
+* Navigate to /data:
 ```
 cd /data
 ```
-  * List files to verify the presence of hello.txt:
+* List files to verify the presence of hello.txt:
 ```ls```
-  *  View the contents of the file:
+*  View the contents of the file:
 ```
 cat hello.txt
 ```
