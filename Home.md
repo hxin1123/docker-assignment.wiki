@@ -59,3 +59,21 @@ http://localhost:8080/
 
 This URL directs your browser to port 8080 on your local machine, where the Docker container's Nginx server is serving the 2048 game. You should now see the game interface, ready to play.
 
+## Assignment 1
+Demonstrate a clear understanding of the basic concepts of Docker volumes.
+
+Steps:
+Create a Docker volume and list it using the docker volume ls command.
+Run a Docker container and attach the volume created in step one.
+Inside the container, write a simple text file to the attached volume.
+Remove the container created in step two, and create a new container and attach it to the same volume.
+Verify the existence of the text file written in step three in the new container
+
+### Steps by steps instruction:
+
+#### Creating and Listing a Docker Volume
+* Create a Volume:
+```
+docker volume create my_volume
+```
+
